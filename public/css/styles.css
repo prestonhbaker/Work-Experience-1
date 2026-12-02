@@ -21,7 +21,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: local('fonts/Inter_18pt-Regular.ttf') format('truetype');
+  src: url('/public/fonts/Inter_18pt-Regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -29,7 +29,7 @@
 
 @font-face {
   font-family: 'Inter';
-  src: local('fonts/Inter_18pt-Bold.ttf') format('truetype');
+  src: url('/public/fonts/Inter_18pt-Bold.woff2') format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -783,10 +783,6 @@ img {
   .hero-media {
     width: 100%;
   }
-
-  .playbook-grid {
-    grid-template-columns: 1fr;
-  } 
 
   .section {
     padding: 64px 0;
